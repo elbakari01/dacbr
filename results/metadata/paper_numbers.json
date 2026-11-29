@@ -1,0 +1,23 @@
+{
+  "base": {
+    "replications_per_setting": 100,
+    "settings": 26
+  },
+  "high_signal": {
+    "replications_per_setting": 100,
+    "settings": 8
+  },
+  "bci": {
+    "splits": 20,
+    "methods": [
+      "DA-CBR",
+      "DA-CBR support + NB2 refit",
+      "NB2 intercept-only",
+      "NB Lasso",
+      "NB MCP+ridge",
+      "NB SCAD+ridge",
+      "NB Elastic Net",
+      "NB Ridge"
+    ]
+  }
+}

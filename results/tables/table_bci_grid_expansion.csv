@@ -1,0 +1,7 @@
+method,mean,max,share_expanded
+DA-CBR,1.2,2.0,0.75
+NB Elastic Net,0.1,2.0,0.05
+NB Lasso,0.0,0.0,0.0
+NB MCP+ridge,0.1,2.0,0.05
+NB Ridge,1.2,2.0,0.6
+NB SCAD+ridge,0.0,0.0,0.0

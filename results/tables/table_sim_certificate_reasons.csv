@@ -1,0 +1,8 @@
+reason,fits
+certified,1786
+empty_active_set,437
+active_set_too_large_for_n,157
+hessian_beta_block_not_positive,116
+dispersion_at_lower_bound,99
+dimension_above_cap,4
+schur_not_positive,1

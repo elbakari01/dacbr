@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "pipeline": "DACBR33",
+  "simulation": {
+    "mode": "extend",
+    "design_tasks": 3400,
+    "complete_before_run": 0,
+    "new_tasks": 3400,
+    "comparator_reuse_tasks": 0
+  },
+  "elapsed_seconds": 21984.762009382248
+}

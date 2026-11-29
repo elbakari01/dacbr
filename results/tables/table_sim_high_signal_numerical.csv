@@ -1,0 +1,7 @@
+method,converged,grid_edge,runtime_median_s,outer_iterations_median,curvature_margin_positive,certificate_applicable,certified
+DA-CBR,0.99625,0.86625,133.6867367499799,16.0,0.8625,0.9,0.875
+NB MCP+ridge,0.99375,0.305,148.12235880002845,22.0,0.57625,,
+NB SCAD+ridge,0.99125,0.31125,135.43277380001382,23.0,0.5,,
+NB Lasso,0.99375,0.0775,13.182565950002754,13.0,0.0,,
+NB Elastic Net,0.99125,0.61125,27.16563479998149,25.0,0.0,,
+NB Ridge,0.99875,0.9975,2.8228699499741197,17.0,0.0,,

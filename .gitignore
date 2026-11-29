@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Numba compilation cache produced by the pipeline
+.numba_cache/
+
+# Heavy per-split checkpoints and run scratch (not needed to reproduce the paper)
+*.pkl
+real_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

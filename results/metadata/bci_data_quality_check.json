@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "path": "C:\\Users\\el_bakari\\Dacbrv2\\result_dacbr33\\bci_counts_reprocessed.csv",
+  "n_plots": 50,
+  "n_columns": 226,
+  "n_species_columns": 225,
+  "response_col": "Alseis.blackiana",
+  "response_mean": 19.66,
+  "response_zero_fraction": 0.0,
+  "response_min": 5.0,
+  "response_max": 93.0,
+  "all_zero_species": [],
+  "problems": []
+}
