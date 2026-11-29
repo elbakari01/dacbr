@@ -72,29 +72,9 @@ count of *Alseis blackiana*; the remaining 224 species are predictors
    lets you inspect every reported number without rerunning.
 
 2. **Application figures.** Figures 9, 10 and 12 in the paper report the BCI
-   application **without** the DA-CBR support refit and **without** the Poisson
-   deviance. Rebuild them from the stored per-split results with:
+   
 
-   ```
-   python src/make_paper_figures.py
-   ```
 
-   This reads `results/bci/real_BCI_raw.csv` and
-   `results/bci/real_BCI_predictions.csv` and writes the three figures into
-   `results/figures/`.
-
-## Notes
-
-- **Pipeline version.** These results were produced by the pipeline version
-  tagged `DACBR33` (see `results/metadata/execution_status.json`). The code in
-  `src/dacbr_pipeline.py` is that version.
-- **Reported comparators.** The pipeline also computes a DA-CBR support refit
-  and a Poisson deviance; the paper's application does not report these, so the
-  corresponding figures are produced by `make_paper_figures.py`. The raw
-  diagnostics remain in `results/tables/` for transparency.
-- **Checkpoints.** Per-split `.pkl` checkpoints produced during a run are not
-  included (they are large and not needed to reproduce the paper); see
-  `.gitignore`.
 
 ## License
 
