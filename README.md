@@ -58,7 +58,7 @@ count of *Alseis blackiana*; the remaining 224 species are predictors
 ## Reproducing the results
 
 1. **Simulation study and BCI application.** The pipeline is a self-contained
-   module with a configuration block and a `main()` entry point (no argparse):
+   module with a configuration block and a `main()` entry point ():
 
    ```
    python src/dacbr_pipeline.py
